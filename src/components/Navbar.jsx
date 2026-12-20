@@ -18,7 +18,7 @@ export default function Navbar() {
   useEffect(() => setOpen(false), [pathname])
 
   return (
-    <nav className="fixed left-1/2 top-11 z-50 flex w-[calc(100%-24px)] max-w-5xl -translate-x-1/2 flex-wrap items-center justify-between gap-4 rounded-3xl border border-white/25 bg-white/10 px-5 py-2.5 shadow-xl backdrop-blur-md lg:rounded-full">
+    <nav className="fixed left-1/2 top-11 z-50 flex w-[calc(100%-24px)] max-w-5xl -translate-x-1/2 flex-wrap items-center justify-between gap-4 rounded-3xl border border-white/25 bg-night/90 px-5 py-2.5 shadow-xl lg:rounded-full lg:bg-white/10 lg:backdrop-blur-md">
       <Link to="/" className="font-extrabold tracking-wide">Frieren<span className="text-gold">.</span>🎄</Link>
       <button aria-label="Menu" onClick={() => setOpen(!open)} className="flex flex-col gap-1 p-2 lg:hidden">
         <i className="h-0.5 w-5 bg-white" /><i className="h-0.5 w-5 bg-white" /><i className="h-0.5 w-5 bg-white" />

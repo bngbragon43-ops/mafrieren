@@ -30,3 +30,9 @@
   img { display: block; max-width: 100%; }
   button { font: inherit; }
 }
+
+@media (max-width: 639px) {
+  .mobile-snowflake:nth-child(n + 17),
+  .mobile-light:nth-child(n + 17) { display: none; }
+}
+
