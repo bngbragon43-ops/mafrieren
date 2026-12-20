@@ -1,4 +1,4 @@
-const modules = import.meta.glob('../assets/gallery/*.jpg', { eager: true, import: 'default' })
+const modules = import.meta.glob('../assets/optimized/thumbs/*.jpg', { eager: true, import: 'default' })
 const IMAGES = Object.keys(modules).sort().map((k) => modules[k])
 
 function Row({ images, reverse }) {
